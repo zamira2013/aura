@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="uz"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AURA — zamonaviy mahsulotlar do'koni"><title>AURA — Find Your Everyday</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"></head>
+<body>
+<div class="topline">AURA CLUB <b>✳</b> YANGI MAVSUM KOLLEKSIYASI <b>✳</b> BIZ BILAN YANGILIKDA QOLING</div>
+<header class="header"><div class="container nav"><a class="brand" href="#home">aura<span>.</span></a>
+<button class="menu-btn" id="menu-btn" aria-label="Menyuni ochish" aria-expanded="false">☰</button>
+<nav class="nav-links" id="nav-links"><a class="nav-link active" href="#home">Bosh sahifa</a><a class="nav-link" href="#products">Mahsulotlar</a><a class="nav-link" href="#about">Biz haqimizda</a><a class="nav-link" href="#contact">Aloqa</a></nav>
+<a class="bag" href="#products">Savat <span id="cart-count">0</span></a></div></header>
+<main>
+<section class="hero" id="home"><div class="container hero-layout">
+<div class="hero-text" data-aos="fade-up"><div class="overline"><i></i> ODDIYLIKDA GO'ZALLIK BOR</div>
+<h1>O'zingizga<br>mos <em>kayfiyat.</em></h1><p>Har bir detalda o'ziga xoslik. Kundalik hayotingizga yangi ruh bag'ishlaydigan tanlangan mahsulotlar bilan tanishing.</p>
+<div class="hero-buttons"><a class="button dark" href="#products">Kolleksiyani ko'rish <b>↗</b></a><a class="under-link" href="#about">Biz haqimizda →</a></div>
+<div class="hero-foot"><strong>01</strong><span></span> YANGI MAVSUM / 2026</div></div>
+<div class="hero-visual" data-aos="fade-left" data-aos-delay="150"><div class="hero-photo"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1100&q=85" alt="Minimalistik zamonaviy soat"></div>
+<div class="round-label">AURA<br>SELECTION<br>✳</div><div class="photo-caption"><span>01 / TIMELESS OBJECTS</span><span>NEW ARRIVALS</span></div><div class="side-word">LESS, BUT BETTER</div></div></div>
+<div class="hero-bottom"><div class="container"><span>YANGI QARASH. YANGI TANLOV.</span><span>↓ PASTGA O'TING</span></div></div></section>
+<section class="intro" id="about"><div class="container intro-grid"><div class="intro-label" data-aos="fade-right"><span class="overline">AURA FALSAFASI</span><span class="big-number">01—</span></div>
+<div class="intro-copy" data-aos="fade-up"><h2>Kamroq shovqin.<br><em>Ko'proq ma'no.</em></h2><p>Biz sizga shunchaki mahsulot emas, balki kundalik hayotga mos, did bilan tanlangan buyumlarni taklif qilamiz. Har bir tanlovingiz o'zingizni ifodalasin.</p><a class="under-link" href="#products">Tanlovimiz bilan tanishing ↗</a></div></div></section>
+<section class="products-section" id="products"><div class="container"><div class="section-head" data-aos="fade-up"><div><span class="overline">BIZNING TANLOV</span><h2>Sevimlilar <em>ro'yxati.</em></h2></div><p>Did bilan tanlangan, siz uchun<br>bir joyga jamlangan mahsulotlar.</p></div>
+<div class="toolbar" data-aos="fade-up"><div class="filter-tabs" id="filter-tabs"><button class="filter-chip selected" data-category="">Barchasi</button><button class="filter-chip" data-category="beauty">Go'zallik</button><button class="filter-chip" data-category="furniture">Uy uchun</button><button class="filter-chip" data-category="smartphones">Texnika</button></div>
+<div class="tools"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Qidirish..."></label><select id="sort" aria-label="Saralash"><option value="default">Saralash</option><option value="low">Arzon narx</option><option value="high">Qimmat narx</option><option value="rating">Reyting</option></select></div></div>
+<div class="product-grid" id="product-grid"><div class="loading">Mahsulotlar yuklanmoqda...</div></div>
+<div class="products-bottom"><span id="product-count">MAHSULOTLAR YUKLANMOQDA</span><button id="load-more" class="button outline">Yana ko'rsatish ↓</button></div></div></section>
+<section class="quote-section"><div class="container quote-inner" data-aos="zoom-in"><span class="quote-mark">“</span><p>Go'zallik — ortiqcha narsalarda emas,<br><em>to'g'ri tanlovda.</em></p><span class="quote-by">AURA / OUR POINT OF VIEW</span></div></section>
+<section class="contact-section" id="contact"><div class="container contact-grid"><div class="contact-copy" data-aos="fade-right"><span class="overline">BIZ BILAN BOG'LANING</span><h2>Biror savolingiz<br><em>bormi?</em></h2><p>Taklif, savol yoki shunchaki salom — biz sizni tinglashdan xursandmiz.</p><div class="contact-email">HELLO@AURA.UZ <b>↗</b></div></div>
+<form class="contact-form" id="contact-form" data-aos="fade-left"><label>ISMINGIZ<input name="name" type="text" placeholder="Ismingiz" required minlength="2"></label><label>EMAIL MANZILINGIZ<input name="email" type="email" placeholder="example@mail.com" required></label><label>XABARINGIZ<textarea name="message" rows="4" placeholder="Xabaringizni yozing..." required minlength="8"></textarea></label><button class="button dark" type="submit">Xabar yuborish ↗</button><p id="form-status" class="form-status">* Demo forma — xabar serverga yuborilmaydi.</p></form></div></section>
+</main>
+<footer class="footer"><div class="container footer-top"><a class="brand" href="#home">aura<span>.</span></a><p>O'zingizga mos kayfiyatni toping.</p><a href="#home" class="back-top">YUQORIGA ↑</a></div><div class="container footer-bottom"><span>© 2026 AURA STORE. DEMO LOYIHA.</span><span>MADE WITH INTENTION ✳</span></div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script><script src="script.js"></script></body></html>
